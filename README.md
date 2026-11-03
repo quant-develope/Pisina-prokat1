@@ -17,3 +17,8 @@ Sales-first static site, Greek + English (35 + 35 pages), served by the Cloudfla
 - Design: whitewash cream, terracotta #c0532e, cobalt #2350a6, sun #e9a23b; Literata + Sofia Sans; arch-shaped photos;
   square buttons with a hard ink shadow; form right under the first screen; floating WhatsApp and a phone bar on mobile.
 - Owner rules: prefab (prokat) pools only, no prices (price "on request"), light theme.
+
+## Specialisation (owner decision 2026-11-03)
+
+This site owns **pools for villas, holiday lets / Airbnb, studios and small hotels**. Do not add small/courtyard pool,
+spa, island or liner-replacement pages: other Spartakos sites own those topics. Removed pages 301 in `worker.js` (MOVED).

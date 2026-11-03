@@ -8,6 +8,15 @@ const FROM = "form@spartakos-pisina.com";
 const TO = "pisina.gr@gmail.com";
 const MAX_FIELD = 2000;
 
+// Pages removed on 2026-11-03 when this site was narrowed to pools for villas, holiday lets and hotels
+// (other Spartakos sites own small pools and spas, islands and liner replacement).
+const MOVED = {
+  "/pisina-gia-avli/": "/oikogeniaki-pisina/",
+  "/pisina-ydromasaz-spa/": "/pisina-gia-vila-kai-katalyma/",
+  "/pisina-se-nisi/": "/pisina-gia-vila-kai-katalyma/",
+  "/antikatastasi-liner-pisinas/": "/liner-haogenplast/",
+};
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -16,6 +25,9 @@ export default {
       // one address for Google: the old workers.dev address and www. are moved permanently to SITE_URL
       return Response.redirect(site.origin + url.pathname + url.search, 301);
     }
+    const path = url.pathname.endsWith("/") ? url.pathname : url.pathname + "/";
+    const bare = path.startsWith("/en/") ? path.slice(3) : path;
+    if (MOVED[bare]) return Response.redirect(url.origin + (path.startsWith("/en/") ? "/en" : "") + MOVED[bare], 301);
     if (url.pathname !== "/api/lead") return env.ASSETS.fetch(request);
     if (request.method !== "POST") return json({ success: false, message: "POST only" }, 405);
     const origin = request.headers.get("Origin");

@@ -30,7 +30,7 @@ PAGES["skimmer"] = S(
          ("How often do I empty the basket?", "Usually once a week, more often in autumn with falling leaves. It takes a minute."),
          ("Can it become an overflow pool later?", "Not in practice, because the wall, gutter and plant room all change. We decide before the design.")],
     gal=["pisina-skimmer-mple-liner", "anoxeidoti-skala-pisinas", "pisina-petrino-spiti-limnos"],
-    rel=["overflow", "coping", "equipment", "courtyard"])
+    rel=["overflow", "coping", "equipment", "family"])
 
 PAGES["overflow"] = S(
     slug="pisina-prokat-yperxeilisis", short="Overflow pool", kicker="For views and wow",
@@ -55,28 +55,6 @@ PAGES["overflow"] = S(
     gal=["kanali-yperxeilisis-schara-konta", "pisina-yperxeilisis-thea-lofoi", "pisina-prokat-thea-thalassa"],
     rel=["villa", "colours", "equipment", "skimmer"])
 
-PAGES["courtyard"] = S(
-    slug="pisina-gia-avli", short="Courtyard pool", kicker="Small spaces",
-    title="Small courtyard pool: a prefab pool in a few m²",
-    desc="Small prefab pool for courtyards and small plots: sizes that work, steps that double as seating, a hidden plant room, heating. Free quote.",
-    h1="Courtyard pool: a cool dip where you didn't expect one",
-    lead="A courtyard of 15 or 20 square metres is enough for a real pool. Designed well, a small pool becomes the most used room of the house from May to October.",
-    ticks=["From about 3 × 2 m of water", "Full-width steps that become a seat", "Less water, faster warming, lower bills"],
-    hero="mikri-pisina-avli-kataskevi",
-    answer="In a courtyard every centimetre counts: the pool is designed together with the seating, the steps and the plant room. For 2 to 4 people, a pool of about 4 × 2.5 m is enough.",
-    secs=[
-        ("How much space you need", """<p>Besides the water, allow a walkway around it, even 60 centimetres on one or two sides. In very narrow yards the pool can sit against a wall, as long as the pipes stay accessible for repairs.</p>
-<table><tr><th>Water</th><th>For whom</th></tr><tr><td>3 × 2 m</td><td>Cooling off for 2 adults, play for children</td></tr><tr><td>4 × 2.5 m</td><td>Family of four, seating on the steps</td></tr><tr><td>5 × 2.5 m</td><td>A few strokes, room for friends</td></tr></table>"""),
-        ("Steps that are also a sofa", """<p>In a small pool, steps shouldn't eat water for no reason. We make them wide, across the full width or in a corner, so you can sit with the water at your waist. The liner covers them like the rest of the pool. More on {{k:steps|steps and benches}}.</p>{{ph:skalia-se-olo-to-platos-pisinas}}"""),
-        ("A plant room you don't see", """<p>A small pump, a filter and the control panel fit in a pit under the deck or a cabinet against a wall. We put it as close to the pool as possible, with sound insulation when it is next to a bedroom. See {{k:equipment|plant room}}.</p>"""),
-        ("Small pool, longer season", """<p>Less water warms up faster. With a cover that keeps the heat in at night and a small heat pump, you swim from April to late October. See {{k:heat|warm water}}.</p>"""),
-    ],
-    faq=[("Does a small pool need a permit?", "For up to 50 m² of water surface a small-scale works approval is usually enough. We explain the process on the permit page."),
-         ("Can it have hydromassage?", "Yes. With massage jets and a separate pump, a small pool becomes a spa. See the hydromassage pool."),
-         ("Will a digger fit in my yard?", "Usually yes, as there are very small machines. If not, we dig by hand or build a raised pool.")],
-    gal=["pisina-ydromasaz-limnos-pergola", "skalia-pisinas-leuko-liner", "yperypsomeni-pisina-me-kanape"],
-    rel=["raised", "spa", "steps", "permit"])
-
 PAGES["raised"] = S(
     slug="yperypsomenes-pisines", short="Raised pool", kicker="Without deep digging",
     title="Raised prefab pool with cladding and a built-in bench",
@@ -96,28 +74,7 @@ PAGES["raised"] = S(
     ],
     faq=[("Is it cheaper than an in-ground pool?", "You save on digging and removing soil, but you add the cladding. If you ask, we price both options for the same space."),
          ("Does it hold up without soil around it?", "Yes, the frame is braced and based for the water pressure without support from the soil.")],
-    rel=["courtyard", "coping", "lights", "spa"])
-
-PAGES["spa"] = S(
-    slug="pisina-ydromasaz-spa", short="Hydromassage spa pool", kicker="A spa in the garden",
-    title="Prefab spa pool with hydromassage for homes and rentals",
-    desc="Small spa pool with hydromassage jets, heating and seating, on a steel frame with liner. Like our project on Limnos. Ask for a quote.",
-    h1="Hydromassage spa pool: warm water and massage in a few m²",
-    lead="A small pool with massage jets, warm water and seats in the water. It fits on a terrace, under a pergola or next to a larger pool.",
-    ticks=["Massage jets with their own pump", "Heating for use beyond summer", "Seating on steps and benches"],
-    hero="pisina-ydromasaz-limnos-pergola",
-    answer="It is a small prefab pool, shallower, with benches in the water and jets that push out water mixed with air. It works like a hot tub, but it is a permanent build with a liner, like our pools.",
-    secs=[
-        ("The Limnos project", """<p>For a guesthouse on Limnos we built a hydromassage pool under a reed pergola, next to the garden table. Guests sit in the water looking at the landscape, and at night the lights change the whole yard. "We have the best pool and jacuzzis in Limnos," the owner wrote in a Google review.</p>{{ph:pisina-limnos-fota-vrady}}"""),
-        ("How the hydromassage works", """<p>Apart from the filter circulation, a spa pool has a second pump just for the jets. The jets mix water with air and we place them at back height when you are seated. The pump starts with a button next to the pool and switches off on a timer.</p>"""),
-        ("Warm water", """<p>A spa is worth more when the water is warm. Because the volume is small, a heat pump warms it fast and keeps it there at low cost, especially with a cover when not in use. See {{k:heat|warm water}}.</p>"""),
-        ("Spa next to a big pool", """<p>If you are building a full pool too, the spa can sit beside it, a little higher, so it spills into it. They share the plant room and water chemistry, but the spa has its own heating and massage pump.</p>"""),
-    ],
-    faq=[("How is it different from a ready-made hot tub?", "A ready-made tub is a plastic shell in a fixed shape. A spa pool is designed to your space, sunk or clad as you like, and has a pool liner and pool equipment."),
-         ("How many people does it seat?", "As many as we design for. 4 to 6 seats on benches around the sides are common."),
-         ("Does it need different care?", "The same as a pool, with slightly more frequent chemistry checks when the water is warm and many people use it.")],
-    gal=["pisina-ydromasaz-limnos-pergola", "pisina-petrino-spiti-limnos", "pisina-limnos-fota-vrady"],
-    rel=["courtyard", "heat", "villa", "raised"])
+    rel=["family", "coping", "lights", "hotel"])
 
 PAGES["lap"] = S(
     slug="pisina-kolymvisis-makria", short="Lap pool", kicker="For people who swim",
@@ -171,50 +128,69 @@ PAGES["villa"] = S(
     secs=[
         ("Count back from the first booking", """<p>The order is: site visit, quote, {{k:permit|approval}}, construction, filling, water balancing. If you ask for a quote in autumn, the pool is comfortably ready before Easter. On islands we also plan around ferry schedules and local crews. See {{k:timeline|timeline}}.</p>"""),
         ("Equipment for hard work", """<ul class="ticks"><li>Filter and pump with headroom, so the water is filtered many times a day.</li><li>{{k:salt|Salt chlorination}} with automatic pH control: steady disinfection without daily chlorine by hand.</li><li>Variable-speed pump for lower power bills all season.</li><li>A cleaning robot, so the pool doesn't depend on when the service crew comes.</li></ul>"""),
-        ("The photo that brings bookings", """<p>An {{k:overflow|overflow}} turns the surface into a mirror. A dark or mosaic liner gives depth to the colour. LED lights give you a second photo of the same pool, the evening one. And a {{k:spa|hydromassage spa}} beside it becomes a reason to stay longer.</p>{{ph:pisina-limnos-fota-vrady}}"""),
+        ("The photo that brings bookings", """<p>An {{k:overflow|overflow}} turns the surface into a mirror. A dark or mosaic liner gives depth to the colour. LED lights give you a second photo of the same pool, the evening one. And a hydromassage spa beside it becomes a reason to stay longer.</p>{{ph:pisina-limnos-fota-vrady}}"""),
         ("Obligations and safety", """<p>Pools at rental properties may have extra requirements depending on the type of operating licence. What applies to you is for your engineer to define. We take care of the technical side: depth markings, suction covers, non-slip steps.</p>"""),
     ],
     faq=[("Do you offer maintenance during the season?", "In Attica we can discuss it. On islands we train the person in charge at handover and stay available by phone and WhatsApp."),
          ("How early should I start?", "The earlier the better. A request in October or November leaves plenty of time for paperwork and construction before spring.")],
     gal=["pisina-prokat-thea-thalassa", "pisina-yperxeilisis-thea-lofoi", "pisina-ydromasaz-limnos-pergola"],
-    rel=["overflow", "spa", "island", "timeline"])
+    rel=["hotel", "rentready", "rentcare", "overflow"])
 
-PAGES["island"] = S(
-    slug="pisina-se-nisi", short="Pool on an island", kicker="Cyclades, Dodecanese, Ionian, Aegean",
-    title="Pool on a Greek island: prefab pool, shipped and built",
-    desc="Prefab pool on a Greek island: panels and liner shipped by ferry, digging in rock, water by truck, a crew that stays to the end. Limnos, Mykonos, Rhodes, Corfu.",
-    h1="Pool on an island: the materials travel, the crew stays to the end",
-    lead="On the islands the hard part isn't the pool, it is the logistics: ferries, machines, water, crews. That is why a prefab pool suits them so well: everything fits on one truck.",
-    ticks=["Projects on Limnos, Mykonos, Rhodes, Corfu, Salamina", "Frame and liner fit in one load", "The crew stays on the island until the water is in"],
-    hero="pisina-petrino-spiti-limnos",
-    answer="On an island, a prefab pool saves shipping rebar, formwork and concrete. Panels, pipes, liner and equipment are loaded together and arrive in one trip.",
+PAGES["hotel"] = S(
+    slug="pisina-xenodocheiou", short="Hotel pool", kicker="For hotels and apartment complexes",
+    title="Pool for a small hotel or apartment complex in Greece",
+    desc="Prefab pool for a small hotel, studios or apartment complex: large surface, shallow zone, filtration for many bathers, built out of season.",
+    h1="Pool for a hotel: heavy use, short works",
+    lead="In a small hotel or a complex of studios the pool works from morning to night with dozens of bathers. We design it for that, and build it while the property is closed.",
+    ticks=["Works only out of season", "Filtration and disinfection for many bathers", "Shallow zone, benches and lighting for a shared space"],
+    hero="pisina-me-xaplostres-kai-deck",
+    answer="A hotel pool differs from a private one in three ways: bather load, safety in a shared space and a build that does not touch the season. A prefab frame helps with all three.",
     secs=[
-        ("What travels and how", """<p>Galvanised panels stack like books, the liner comes folded to the pool's dimensions and the equipment in boxes. Everything is loaded on a truck in Attica and goes on the ferry, so the project doesn't wait for island suppliers.</p>{{ph:skeletos-pisinas-prokat-panels}}"""),
-        ("Digging in rock and on slopes", """<p>In the Cyclades and the Dodecanese we often find rock just below the surface, or plots sloping towards the sea. Then the pool goes half in, half out, with cladding on the low side. See {{k:raised|raised pool}}. We arrange the digger with a local partner once we have seen the ground.</p>"""),
-        ("Water for the first fill", """<p>On many islands mains water isn't enough to fill a pool. The first fill comes by water truck, booked in advance to arrive the day the liner is ready. After that, the pool only needs topping up for evaporation.</p>"""),
-        ("Where we have worked", """<p>Limnos, Mykonos, Rhodes, Corfu, Salamina, and on the mainland, for example in Trikala and Oropos. On Limnos we built a pool and a hydromassage spa for a guesthouse, which you can see in our {{k:projects|projects}}.</p>{{ph:pisina-ydromasaz-limnos-pergola}}"""),
+        ("Size and shape for shared use", """<p>In a complex with many rooms, water surface matters more than depth. A long pool with a shallow zone for children and a bench along one wall takes more people without feeling crowded. See {{k:steps|steps and benches}} and the {{k:family|family pool}} with a shallow end.</p>"""),
+        ("Water that copes with many bathers", """<ul class="ticks"><li>Filter and pump sized for frequent turnover, with headroom for the busy days of August.</li><li>{{k:salt|Salt chlorination}} with automatic pH, so disinfection does not depend on staff hours.</li><li>More return inlets for even circulation across a large surface.</li><li>A {{k:equipment|plant room}} the technician can reach without crossing the guest area.</li></ul>"""),
+        ("Safety and regulations", """<p>Pools at tourist accommodation may have extra obligations, depending on the type of property and its operating licence. Your engineer and the relevant authorities set what applies to yours. We handle the technical side: anti-slip liner on the steps, depth marking on the coping, {{k:lights|lighting}} for the evening and a {{k:cover|cover}} for winter.</p>"""),
+        ("A schedule that respects bookings", """<p>We start in winter, when the property is closed. Crews work in a defined area and {{k:timeline|construction}} ends before the first booking. See also <a href="/en/pisina-etoimi-prin-ti-sezon/">when to start</a>.</p>"""),
     ],
-    faq=[("Do you charge extra for an island?", "Transport and the crew's accommodation are included in the quote as separate lines, so you know what you pay for."),
-         ("What is the best season?", "Autumn and winter: ferries have space, crews are available and the pool is ready for the season.")],
-    gal=["pisina-petrino-spiti-limnos", "pisina-limnos-fota-vrady", "mikri-pisina-avli-kataskevi"],
-    rel=["villa", "raised", "overflow", "timeline"])
+    faq=[("Does a hotel pool need a different permit?", "That depends on the property and its licence. Your engineer checks it from the start, and we adapt the technical details to the requirements."),
+         ("Can it be larger than 50 m²?", "Yes. Above 50 m² of water surface a building permit is usually needed instead of a small-scale works approval. We discuss it at the site visit.")],
+    gal=["pisina-me-xaplostres-kai-deck", "pisina-yperxeilisis-thea-lofoi", "fotismos-pisinas-led-vrady"],
+    rel=["villa", "rentcare", "rentready", "overflow"])
 
-PAGES["reline"] = S(
-    slug="antikatastasi-liner-pisinas", short="Liner replacement", kicker="Pool renovation",
-    title="Pool liner replacement: a new look without demolition",
-    desc="Replacing the liner in an existing pool: when it is needed, how it is done, new Haogenplast colours, checking walls and pipes. Ask for a quote.",
-    h1="Liner replacement: your pool, new again",
-    lead="Faded colour, wrinkles, a leak nobody can find? Usually the pool isn't the problem, the membrane is. A new liner gives the same pool a new look, new watertightness and a new warranty.",
-    ticks=["No demolition, no rubble", "New colour or pattern from the Haogenplast range", "New liner with a 10-year written warranty"],
-    hero="gkri-liner-pisinas-topothetisi",
-    answer="A liner replacement means draining, removing the old membrane, checking and repairing walls and floor, measuring, fitting the new liner and refilling. We also do it in pools we didn't build.",
+PAGES["rentcare"] = S(
+    slug="syntirisi-pisinas-katalymatos", short="Holiday-let pool care", kicker="For holiday-let owners",
+    title="Pool care for a holiday let or Airbnb during the season",
+    desc="How to keep the water crystal clear in a villa or Airbnb pool with guests changing every few days: automation, checks between bookings, rules for guests.",
+    h1="Holiday-let pool care: water ready for every arrival",
+    lead="In a rented villa, guests see the pool before they see the living room. If the water is cloudy, the review is written that same day. The answer is a little automation and a steady routine between bookings.",
+    ticks=["Automatic disinfection and pH", "A 20-minute routine at every changeover", "Training for the person in charge at handover"],
+    hero="tirkouaz-nero-pisinas-leuko-liner",
+    answer="The water in a holiday-let pool stays stable when disinfection runs automatically and someone checks three things at every changeover: level, cleanliness and readings.",
     secs=[
-        ("When it is time for a new liner", """<ul class="ticks"><li>The colour has faded badly at the waterline.</li><li>The membrane has gone stiff or cracked at corners and steps.</li><li>The level drops faster than evaporation. See {{k:cloudy|water problems}}.</li><li>You simply want a different colour or pattern.</li></ul>"""),
-        ("How the replacement is done", """<p>We drain the pool, handling the water properly, remove the old liner and check walls, corners and floor. Anything not smooth is fixed, because a new liner shows every bump. We measure precisely, the liner is cut and welded to the pool's dimensions and fitted with a vacuum so it sits without wrinkles. As it fills, flanges and fittings go back on.</p>{{ph:dapedo-pisinas-prokat-prin-liner}}"""),
-        ("A chance to upgrade", """<p>With the pool empty, it is the best moment for anything else you wanted: LED lighting instead of old lamps, new inlets, salt chlorination, a ladder or steps. See {{k:lights|LED lighting}} and {{k:salt|salt water pool}}.</p>"""),
-        ("Which colour now", """<p>If the old one was classic blue, many people move to white for turquoise water or to charcoal for deep blue. We bring samples and you see them inside your own pool. See {{k:colours|water colour}}.</p>{{ph:liner-haogenplast-stonetile-sapphire-pisina}}"""),
+        ("Equipment that does the work", """<ul class="ticks"><li>{{k:salt|Salt chlorination}} with automatic pH dosing: disinfection carries on when nobody is there.</li><li>A filter timer set for the hours with the most bathers.</li><li>A robot cleaner for the floor, so nobody has to vacuum every day.</li><li>A {{k:cover|cover}} for days without a booking.</li></ul>"""),
+        ("The routine at every changeover", """<ol class="tl"><li>Test pH and chlorine, note them in a simple log.</li><li>Empty the skimmer baskets and pump strainer.</li><li>Brush the waterline, where sunscreen collects.</li><li>Check and top up the level.</li><li>Look at the filter gauge and backwash if it has risen.</li></ol><p>The full weekly routine is on the {{k:weekly|weekly care}} page.</p>"""),
+        ("When the water clouds mid-season", """<p>A busy weekend with many children can cloud the water. A shock dose in the evening, the filter running overnight and a backwash in the morning usually do it. See what to do about {{k:cloudy|cloudy or green water}}.</p>"""),
+        ("Rules for guests", """<p>A small card by the pool with three rules, shower before swimming, no glass, cover handled only by staff, prevents most problems. We write it with you at handover, in Greek and English.</p>"""),
     ],
-    faq=[("Do you put liners in concrete pools?", "Yes, if the surface is in good condition or can be repaired. Many old tiled pools are renovated this way."),
-         ("How long is the pool out of use?", "A few days of work plus filling. The exact schedule depends on wall repairs and is written in the quote.")],
-    gal=["gkri-liner-pisinas-topothetisi", "liner-psifida-gemisma-pisinas", "pisina-prokat-gemisma-liner-ammou"],
-    rel=["liner", "colours", "warranty", "lights"])
+    faq=[("Do you take on the maintenance?", "In Attica we can discuss it. Elsewhere we train the person in charge or your local partner and stay available by phone."),
+         ("Should the pool be drained at the end of the season?", "No. A liner pool stays full over winter. See winter closing.")],
+    gal=["tirkouaz-nero-pisinas-leuko-liner", "pisina-skimmer-mple-liner", "pisina-limnos-fota-vrady"],
+    rel=["villa", "hotel", "weekly", "cloudy"])
+
+PAGES["rentready"] = S(
+    slug="pisina-etoimi-prin-ti-sezon", short="Ready before the season", kicker="For villas and holiday lets",
+    title="A pool ready before the season: when a villa should start",
+    desc="When the pool of a villa or holiday let should start so it is ready before the first booking: site visit, approval, construction, filling, photos.",
+    h1="A pool ready before the first booking: the calendar backwards",
+    lead="For a holiday-let owner the pool has one date that does not move: the first booking. We count backwards from there, and every step has its place.",
+    ticks=["Start in autumn", "Approval and build in winter", "Photos for the platforms in spring"],
+    hero="pisina-prokat-thea-thalassa",
+    answer="If you ask for a quote in autumn, there is plenty of time for approval, construction and filling, so the pool can be photographed before spring bookings open.",
+    secs=[
+        ("The calendar", """<ol class="tl"><li><b>September–October:</b> photos on WhatsApp, {{k:visit|site visit}}, written {{k:offer|quote}}.</li><li><b>October–December:</b> the engineer prepares the {{k:permit|approval}}, we order liner and equipment.</li><li><b>Winter:</b> digging, frame, pipes, liner, whenever the weather allows.</li><li><b>Before Easter:</b> filling, water balancing, {{k:lights|lighting}}, deck.</li><li><b>Spring:</b> photos for the booking platforms, by day and by night.</li></ol>"""),
+        ("What delays a project", """<ul class="ticks"><li>A request that arrives in March: the time for paperwork and building gets tight.</li><li>Design changes after the liner is ordered.</li><li>Water for the first fill not booked in time, especially on islands.</li><li>Power for the plant room not planned.</li></ul>"""),
+        ("Photos that bring bookings", """<p>The first photos go up on the platforms before the first guest arrives. An {{k:overflow|overflow pool}} with clear, still water, shot in the morning and again at dusk with the lights on, gives two different pictures from the same spot.</p>"""),
+    ],
+    faq=[("Can you build during the season?", "We can, but at a working property we do not recommend it: noise and crews do not go with guests. Winter is the right time."),
+         ("What if it rains a lot in winter?", "The schedule has room for weather. A prefab frame does not wait for anything to cure, so lost days are made up quickly.")],
+    gal=["pisina-prokat-thea-thalassa", "pisina-psifida-deck-vradini", "pisina-prokat-etoimi-gia-nero"],
+    rel=["villa", "hotel", "timeline", "permit"])

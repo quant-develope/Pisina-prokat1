@@ -3,14 +3,14 @@ Part 2 (pool types) in pages_en2.py, part 3 (build, planning, care) in pages_en3
 
 AREA = "Attica, the islands, all of Greece"
 
-NAV = [("skimmer", "Pools"), ("liner", "Liner"), ("timeline", "How we work"), ("projects", "Projects"),
+NAV = [("villa", "Villas & Airbnb"), ("hotel", "Hotels"), ("skimmer", "Pools"), ("liner", "Liner"), ("projects", "Projects"),
        ("faq", "FAQ"), ("contact", "Contact")]
 
 MENU = [
-    ("Prefab pools", [("skimmer", "Skimmer pool"), ("overflow", "Overflow pool"), ("courtyard", "Courtyard pool"),
-                      ("raised", "Raised pool"), ("spa", "Hydromassage spa pool"), ("lap", "Lap pool"),
-                      ("family", "Family pool"), ("villa", "Pool for villas & rentals"), ("island", "Pool on an island"),
-                      ("reline", "Liner replacement")]),
+    ("For holiday lets", [("villa", "Pool for villas & Airbnb"), ("hotel", "Hotel pool"),
+                          ("rentready", "Ready before the season"), ("rentcare", "Care during the season")]),
+    ("Prefab pools", [("skimmer", "Skimmer pool"), ("overflow", "Overflow pool"),
+                      ("raised", "Raised pool"), ("lap", "Lap pool"), ("family", "Family pool")]),
     ("Materials & equipment", [("frame", "Steel frame"), ("liner", "Haogenplast liner"), ("colours", "Water colour"),
                                ("steps", "Steps & benches"), ("coping", "Coping & surround"), ("equipment", "Plant room"),
                                ("salt", "Salt water pool"), ("heat", "Warm water"), ("lights", "LED lighting")]),
@@ -25,8 +25,8 @@ MENU = [
 FORM = dict(eb="Free quote", h="Tell us about your space. The quote is free and commits you to nothing.",
             p="Fill in the basics. Our technician calls you, we book a site visit and you get a written, itemised quote for your own pool.",
             perks=["We usually answer the same day", "Written quote per item, no small print", "One crew from the dig to the first swim"],
-            name="Name", phone="Phone", area="Area or island", type="What are you interested in",
-            opts=["New pool", "Overflow", "Small / raised", "Spa with hydromassage", "Liner replacement", "Not sure yet"],
+            name="Name", phone="Phone", area="Area or island of the property", type="What are you interested in",
+            opts=["Pool for a villa / Airbnb", "Hotel pool", "Overflow", "Pool for my home", "Not sure yet"],
             dims="Rough size of the space", msg="Anything else?", send="Get my quote", alt="or send the same via",
             note="Your details go only to our technician.", privt="Privacy")
 
@@ -34,20 +34,20 @@ FORM = dict(eb="Free quote", h="Tell us about your space. The quote is free and 
 def _home(p, B):
     L = lambda k: B.path_of("en", k)  # noqa: E731
     pc = lambda n, s="(min-width: 1000px) 30vw, 100vw": B.pic(n, "en", s, zoom=False)  # noqa: E731
-    svc = [("skimmer", "pisina-gazon-xylini-stefani", "Skimmer pool", "The pool for gardens and summer houses. Simple to use, sensible to run."),
-           ("overflow", "pisina-yperxeilisis-skouro-liner", "Overflow pool", "Water level with the deck, a surface like a mirror."),
-           ("courtyard", "mikri-pisina-avli-kataskevi", "Courtyard pool", "A small pool for yards from 15–20 m²."),
-           ("raised", "yperypsomeni-pisina-me-kanape", "Raised pool", "Above ground, with a bench to sit on."),
-           ("spa", "pisina-ydromasaz-limnos-pergola", "Hydromassage spa", "Warm water and massage jets in a few square metres."),
-           ("reline", "gkri-liner-pisinas-topothetisi", "Liner replacement", "A new look for an old pool, without breaking anything.")]
+    svc = [("villa", "pisina-psifida-deck-vradini", "Pool for villas & Airbnb", "Built in winter, photos that bring bookings in summer."),
+           ("hotel", "pisina-me-xaplostres-kai-deck", "Hotel pool", "For studios, apartments and small hotels with many bathers."),
+           ("overflow", "pisina-yperxeilisis-skouro-liner", "Overflow pool", "The mirror surface that stands out on booking platforms."),
+           ("rentready", "pisina-prokat-thea-thalassa", "Ready before the season", "The calendar counted back from the first booking."),
+           ("rentcare", "tirkouaz-nero-pisinas-leuko-liner", "Care during the season", "Automation and a routine for every changeover."),
+           ("family", "skalia-se-olo-to-platos-pisinas", "Shallow zone for children", "For properties that host families.")]
     cards = "".join('<a href="%s">%s<span><b>%s</b><small>%s</small><i>Find out more →</i></span></a>' % (L(k), pc(n), t, s) for k, n, t, s in svc)
     places = "".join("<span>%s</span>" % x for x in ["Limnos", "Mykonos", "Rhodes", "Corfu", "Salamina", "Oropos", "Trikala", "Kallithea", "Attica"] * 2)
     return """<section class="hero"><div class="w hero-g">
  <div>
-  <p class="eyebrow">Prefab pools · Attica & islands</p>
-  <h1>The pool you want, <em>built in weeks</em>, not months</h1>
-  <p class="lead">Galvanised steel frame, Haogenplast liner with a 10-year written warranty and one crew that handles everything: site visit, paperwork, digging, equipment, water.</p>
-  <ul class="ticks"><li>Written, itemised quote at no charge</li><li>Small-scale works approval for pools up to 50 m²</li><li>Projects from Limnos to Corfu</li></ul>
+  <p class="eyebrow">Pools for villas, Airbnb and hotels · Greece</p>
+  <h1>A pool for your villa or holiday let, <em>built in winter</em>, ready for the first booking</h1>
+  <p class="lead">Prefab pools for rental villas, Airbnb, studios and small hotels in Greece. Galvanised steel frame, Haogenplast liner with a 10-year written warranty, equipment for many bathers and one crew from the site visit to the first fill.</p>
+  <ul class="ticks"><li>Built out of season, no lost bookings</li><li>Automatic disinfection for houses with changing guests</li><li>Pool and hot tub for a guesthouse on Limnos</li></ul>
   <div class="cta"><a class="btn btn-l" href="#forma">Get a free quote</a><a class="btn btn-wa btn-l" href="https://wa.me/{wa}">{wai}Send a photo on WhatsApp</a></div>
   <p class="hero-note">Or call: <a href="tel:+302121048320">+30 212 104 8320</a> · Monday–Saturday</p>
  </div>
@@ -107,9 +107,9 @@ def _home(p, B):
            permit=L("permit"), price=L("price"), visit=L("visit"), salt=L("salt"), heat=L("heat"), weekly=L("weekly"))
 
 
-HOME = dict(path="/en/", title="Prefab pools in Greece with a free quote | Pisina Prokat - Spartakos",
-            desc="Prefab pools with a galvanised steel frame and Haogenplast liner, 10-year liner warranty. Skimmer, overflow, spa and small pools across Greece. Free quote.",
-            h1="Prefab pools", short="Home", hero="pisina-petrino-spiti-limnos", body=_home, cls="home", form_id="forma-2",
+HOME = dict(path="/en/", title="Pools for villas, Airbnb & hotels | Pisina Prokat - Spartakos",
+            desc="Prefab pools for rental villas, Airbnb, studios and hotels in Greece: built out of season, equipment for many bathers, 10-year liner warranty. Free quote.",
+            h1="Pools for villas and holiday lets", short="Home", hero="pisina-petrino-spiti-limnos", body=_home, cls="home", form_id="forma-2",
             form_title="Ready? The quote is free.",
             faq=[("How soon can I swim?", "Building on site takes weeks, because the frame arrives ready-made and there is no concrete to cure. The exact schedule, together with the time for the approval, is written in the quote."),
                  ("How much does it cost?", "We don't give 'from' prices, because two pools of the same size can differ a lot in digging, equipment and access. After the site visit you get a written quote with every job listed, free of charge."),
@@ -146,7 +146,7 @@ PAGES["projects"] = dict(
     slug="erga", short="Projects", title="Projects: photos of our prefab pools | Pisina Prokat - Spartakos",
     desc="Photos of prefab pools we have built: Limnos, gardens, terraces, overflow pools, lighting at night and construction stages.",
     h1="Projects", hero="pisina-petrino-spiti-limnos", body=_projects,
-    rel=["overflow", "spa", "raised", "island"])
+    rel=["overflow", "hotel", "raised", "villa"])
 
 
 def _faq(p, B):
@@ -167,9 +167,9 @@ PAGES["faq"] = dict(
          ("How much electricity does it use?", 'The pump is the biggest consumer. With a variable-speed pump and a good schedule, consumption drops noticeably. See <a href="/en/michanostasio-pisinas/">plant room</a>.'),
          ("How much water does the first fill need?", "As much as the pool's volume: length × width × average depth. An 8 × 4 m pool with an average depth of 1.40 m needs about 45 cubic metres. On islands it often comes by water truck."),
          ("What happens in winter?", 'The pool stays full. We lower the level a little, protect the pipes and put on a cover. See <a href="/en/xeimerino-kleisimo-pisinas/">winter closing</a>.'),
-         ("Do you build on islands?", 'Yes. Panels and liner travel easily by truck and ferry. See <a href="/en/pisina-se-nisi/">pool on an island</a>.'),
+         ("Do you build on islands?", 'Yes. Panels and liner travel easily by truck and ferry, and most of the rental properties we work for are on islands. See <a href="/en/pisina-gia-vila-kai-katalyma/">pools for villas</a>.'),
          ("How is the price worked out?", 'After the site visit, in a written quote per item. We don\'t give "from" prices. See <a href="/en/timi-pisinas-prokat/">what sets the price</a>.'),
-         ("Do you replace liners in pools you didn't build?", 'Yes, in liner pools from any maker, once we have checked the walls. See <a href="/en/antikatastasi-liner-pisinas/">liner replacement</a>.')],
+         ("Do you build pools for licensed tourist properties?", 'Yes. We adapt the technical details to whatever your engineer specifies for the property. See the <a href="/en/pisina-xenodocheiou/">hotel pool</a>.')],
     rel=["price", "permit", "timeline", "warranty"])
 
 

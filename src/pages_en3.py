@@ -21,7 +21,7 @@ PAGES["frame"] = G(
     secs=[
         ("Panels, bolts, braces", """<p>Each panel is a steel sheet with ribs that make it rigid. The panels are bolted together along their full height to form the walls. Behind each joint goes a triangular brace, standing on the footing, that keeps the wall vertical when the pool fills.</p>{{ph:antiridies-panels-pisinas-prokat}}"""),
         ("Footing and backfill", """<p>The panels stand on a perimeter concrete footing, carefully levelled. Once the pipes are in, the space behind the walls is filled with lean concrete or suitable material so the frame locks into the ground. The pool floor is finished smooth for the liner to sit right.</p>{{ph:ekskafi-pisinas-panels-solines}}"""),
-        ("Why it lasts", """<p>Galvanising protects the steel from rust in damp ground. The pool water never touches it, and the panels don't crack with heat and cold the way rigid concrete can. When, after many years, the pool needs refreshing, the {{k:reline|liner}} changes, not the wall.</p>"""),
+        ("Why it lasts", """<p>Galvanising protects the steel from rust in damp ground. The pool water never touches it, and the panels don't crack with heat and cold the way rigid concrete can. When, after many years, the pool needs refreshing, the liner changes, not the wall.</p>"""),
         ("Shapes it gives", """<p>Straight lines: rectangle, L-shape, recesses for steps or a bench, a gutter for an {{k:overflow|overflow}}. Corners and steps are also built from steel parts before the liner.</p>{{ph:gooniaka-skalia-pisinas-prokat}}"""),
     ],
     faq=[("Does the frame rust?", "The steel is galvanised and never in contact with the pool water. In normal ground with proper drainage it stays protected for decades."),
@@ -42,12 +42,12 @@ PAGES["liner"] = G(
         ("From measuring to welding", """<p>Once the frame is up and the floor finished, we measure the pool point by point. The liner is cut and heat-welded to fit like a glove. It hooks into a profile at the top of the walls and, with the air sucked out from behind, sits without wrinkles before the water goes in.</p>{{ph:gkri-liner-pisinas-topothetisi}}"""),
         ("Why Haogenplast", """<p>Haogenplast has made pool membranes for decades and has one of the richest colour ranges: plain colours, 3D textures, stone, mosaic and wood looks. The sheets are protected against UV and pool chemicals, which matters under the Greek sun.</p>{{ph:liner-haogenplast-stoneflex-pearl-pisina}}"""),
         ("How to look after it", """<ul class="ticks"><li>Correct pH and chlorine: the most important thing for keeping the colour. See {{k:weekly|weekly care}}.</li><li>Never drain the pool fully without a reason.</li><li>Brushes and robots made for liners, never metal ones.</li><li>A cover in winter, for less sun and less dirt.</li></ul>"""),
-        ("When it eventually wears", """<p>After many years, the liner is replaced in a few days and the frame stays as it is. See {{k:reline|liner replacement}}.</p>"""),
+        ("When it eventually wears", """<p>After many years, the liner is replaced in a few days and the frame stays as it is. See liner replacement.</p>"""),
     ],
     faq=[("Does it puncture easily?", "Not in normal use. A small cut from a sharp object is repaired with a special patch, even underwater."),
          ("Is it slippery?", "A liner is as smooth as a glossy tile. For steps there is a non-slip version with a textured surface.")],
     gal=["liner-haogenplast-matrix-dune-pisina", "liner-haogenplast-pacific-pisina", "liner-haogenplast-larch-nature-pisina"],
-    rel=["colours", "reline", "warranty", "frame"])
+    rel=["colours", "liner", "warranty", "frame"])
 
 PAGES["colours"] = G(
     slug="chroma-nerou-pisinas", short="Water colour", kicker="Design",
@@ -72,7 +72,7 @@ PAGES["colours"] = G(
          ("Does the colour fade?", "With correct water chemistry, very little. Heavily chlorinated, acidic water is what bleaches a liner.")],
     gal=["liner-haogenplast-mavro-pisina", "liner-haogenplast-ammos-pisina", "liner-haogenplast-light-green-pisina",
          "liner-haogenplast-navy-blue-pisina", "liner-haogenplast-anoixto-gkri-pisina", "liner-haogenplast-3d-sky-blue-pisina"],
-    rel=["liner", "overflow", "reline", "lights"])
+    rel=["liner", "overflow", "lights"])
 
 PAGES["steps"] = G(
     slug="skalia-kai-pagkakia-pisinas", short="Steps & benches", kicker="Design",
@@ -86,12 +86,12 @@ PAGES["steps"] = G(
     secs=[
         ("Full-width steps", """<p>The friendliest entry: wide, shallow treads that lead gently into the water. They become a seat, a children's area and a spot for a drink in the water. They take about one to one and a half metres of the pool's length.</p>{{ph:skalia-pisinas-leuko-liner}}"""),
         ("Corner steps", """<p>A triangle or quarter-circle in a corner takes less water and leaves the rest of the length free for swimming. A good choice for medium pools. See also {{k:lap|lap pool}}.</p>{{ph:gooniaka-skalia-pisinas-prokat}}"""),
-        ("A bench in the water", """<p>A step-bench along one wall, about 45 centimetres below the surface. Ideal in a {{k:spa|hydromassage spa}} and in {{k:courtyard|small pools}} where you want many people to sit.</p>"""),
+        ("A bench in the water", """<p>A step-bench along one wall, about 45 centimetres below the surface. Ideal in a hydromassage spa and in small pools where you want many people to sit.</p>"""),
         ("Stainless steel ladder", """<p>It hangs on the edge and rests on the wall. It takes no space, can be added to an existing pool and is the classic solution at the deep end. It is fixed into anchors set in the coping.</p>{{ph:anoxeidoti-skala-pisinas}}"""),
     ],
     faq=[("Are liner steps slippery?", "For steps we recommend a liner with a non-slip texture. You feel the difference underfoot straight away."),
          ("Can I have both steps and a ladder?", "Yes, and in large pools it is the best solution: steps in the shallow end, a ladder in the deep end.")],
-    rel=["family", "courtyard", "lap", "liner"])
+    rel=["family", "lap", "liner"])
 
 PAGES["coping"] = G(
     slug="stefani-kai-periigyros", short="Coping & surround", kicker="Design",
@@ -163,11 +163,11 @@ PAGES["heat"] = G(
         ("Heat pump", """<p>It works like an air conditioner in reverse: it pulls heat from the air and gives it to the water. It is efficient while the air is mild, which is exactly spring and autumn when you need it. We size it from the volume, the area and how early you want to open the pool.</p>"""),
         ("A cover: the cheapest heating", """<p>The biggest heat loss is evaporation from the surface at night. An insulating cover cuts it and keeps the water clean too. Without it, the heat pump works much harder. See {{k:cover|cover and safety}}.</p>"""),
         ("Solar collectors", """<p>Where there is a south-facing roof or space near the pool, special collectors warm the water for free while the sun shines. They don't help much on cloudy days, so they are often combined with a heat pump.</p>"""),
-        ("Spas and small pools", """<p>In {{k:spa|hydromassage spa pools}} and {{k:courtyard|small pools}} heating is worth it more than anywhere: the volume is small, the water warms fast and the cost stays low.</p>"""),
+        ("Spas and small pools", """<p>In hydromassage spa pools and small pools heating is worth it more than anywhere: the volume is small, the water warms fast and the cost stays low.</p>"""),
     ],
     faq=[("What temperature is comfortable?", "Most people feel comfortable at about 27–28 °C. For a spa we go higher."),
          ("Can I swim in winter?", "Technically yes, but costs rise steeply with cold air. For winter bathing a small spa makes more sense.")],
-    rel=["cover", "spa", "equipment", "winter"])
+    rel=["cover", "hotel", "equipment", "winter"])
 
 PAGES["lights"] = G(
     slug="fota-pisinas-led", short="LED lighting", kicker="Equipment",
@@ -202,7 +202,7 @@ PAGES["visit"] = G(
     secs=[
         ("What we look at", """<ul class="ticks"><li><b>Position</b>: sun, wind, trees, view, distance from the house and boundaries.</li><li><b>Ground</b>: soil, rock, old fill, water that collects when it rains.</li><li><b>Access</b>: where the digger gets in, where the soil goes, where the truck stops.</li><li><b>Services</b>: electrical panel, water supply, a drain point for backwash.</li><li><b>Plant room</b>: where it goes so it is close and quiet.</li></ul>"""),
         ("What to have ready", """<p>If you have a topographic survey or house drawings, keep them handy. Think about who will use the pool and whether you want {{k:heat|warm water}}, {{k:salt|salt}}, {{k:lights|lights}}. And if you have photos you like, show us: they say more than words.</p>"""),
-        ("Outside Attica", """<p>For islands and other areas we start with photos, video and dimensions on WhatsApp. That gives a first picture before we organise a visit. See {{k:island|pool on an island}}.</p>"""),
+        ("Outside Attica", """<p>For islands and other areas we start with photos, video and dimensions on WhatsApp. That gives a first picture before we organise a visit. See pool on an island.</p>"""),
         ("After the visit", """<p>You receive a written quote with every job and material listed separately, a drawing and a timeline. See {{k:offer|what the quote includes}}.</p>"""),
     ],
     faq=[("How long does the visit take?", "Usually about an hour, depending on the plot and your questions."),
@@ -227,7 +227,7 @@ PAGES["permit"] = G(
     ],
     faq=[("Can I start before the approval is issued?", "No. Construction starts once the approval is issued. Meanwhile we prepare materials and the schedule."),
          ("Does a raised pool need approval?", "Yes, just like an in-ground one. A permanent pool is a permanent structure.")],
-    rel=["timeline", "visit", "courtyard", "price"])
+    rel=["timeline", "visit", "family", "price"])
 
 PAGES["timeline"] = G(
     slug="chronodiagramma-kataskevis", short="Timeline", kicker="How we work",
@@ -270,12 +270,12 @@ PAGES["price"] = G(
 <tr><td>Surround</td><td>Coping, decking, paving</td></tr>
 <tr><td>Location</td><td>Transport and crew accommodation on islands</td></tr></table>"""),
         ("Why we don't give 'from' prices", """<p>A "from" price usually means the simplest pool, on the easiest plot, with none of what you would actually want. Then the extras begin. We prefer to see the space and give you one price that holds, written item by item.</p>"""),
-        ("How to keep costs in check", """<ul class="ticks"><li>Choose the size you will use, not the largest that fits. See {{k:courtyard|courtyard pool}}.</li><li>Skimmer instead of overflow where the view doesn't call for it.</li><li>A shallower pool: less digging, less water, less heating.</li><li>Equipment that can be added later (e.g. heating), with the connections ready now.</li></ul>"""),
+        ("How to keep costs in check", """<ul class="ticks"><li>Choose the size you will use, not the largest that fits. See courtyard pool.</li><li>Skimmer instead of overflow where the view doesn't call for it.</li><li>A shallower pool: less digging, less water, less heating.</li><li>Equipment that can be added later (e.g. heating), with the connections ready now.</li></ul>"""),
         ("Running costs", """<p>Electricity for the pump, water for evaporation, a few chemicals. With a variable-speed pump, {{k:salt|salt}} and a {{k:cover|cover}} the season's costs stay reasonable. See {{k:equipment|plant room}}.</p>"""),
     ],
     faq=[("Can you give me a ballpark price on the phone?", "We don't give prices on the phone, because it would be guesswork. With photos and dimensions on WhatsApp we can discuss options before the site visit."),
          ("Are there hidden charges?", "The quote lists every job. If something changes, e.g. we hit unexpected rock, we tell you before doing it.")],
-    rel=["offer", "visit", "vs", "courtyard"])
+    rel=["offer", "visit", "vs", "family"])
 
 PAGES["offer"] = G(
     slug="ti-periechei-i-prosfora", short="The quote", kicker="Before you start",
@@ -314,7 +314,7 @@ PAGES["vs"] = G(
 <tr><td>Renovation</td><td>New liner in a few days</td><td>Breaking out and re-tiling</td></tr>
 <tr><td>Islands</td><td>Everything in one load</td><td>Rebar, concrete, local crews</td></tr></table>"""),
         ("Time", """<p>With concrete you wait for formwork, rebar, pouring and curing before waterproofing and tiling. With prefab the frame arrives ready, and once it is backfilled the liner goes in. See {{k:timeline|timeline}}.</p>"""),
-        ("Durability", """<p>Steel doesn't crack like rigid concrete when the ground moves slightly. A liner has no joints where algae hide. And if, after years, it needs refreshing, that is a {{k:reline|liner replacement}}, not a jackhammer.</p>"""),
+        ("Durability", """<p>Steel doesn't crack like rigid concrete when the ground moves slightly. A liner has no joints where algae hide. And if, after years, it needs refreshing, that is a liner replacement, not a jackhammer.</p>"""),
         ("When we recommend concrete", """<p>When you want a curved, free-form pool, or when the pool is part of the house's structure, for example on a roof. In those cases we tell you honestly.</p>"""),
     ],
     faq=[("Is prefab always cheaper?", "It usually costs less for the same size and, above all, is more predictable, because the uncertainties of concrete are gone. The final comparison comes from a quote for your own space."),
@@ -337,7 +337,7 @@ PAGES["warranty"] = G(
         ("And after", """<p>Anything that worries you, a photo on WhatsApp. Most of the time the answer is a five-minute adjustment. When it is needed, we come.</p>"""),
     ],
     faq=[("Does the warranty transfer if the house is sold?", "Each warranty's terms are set by the manufacturer. Keep the documents with the house papers.")],
-    rel=["liner", "weekly", "offer", "reline"])
+    rel=["liner", "weekly", "offer"])
 
 # ---------------- care ----------------
 PAGES["weekly"] = G(
