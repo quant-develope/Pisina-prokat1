@@ -19,7 +19,7 @@ MENU = [
                          ("warranty", "Εγγύηση")]),
     ("Φροντίδα", [("weekly", "Φροντίδα της εβδομάδας"), ("cloudy", "Θολό ή πράσινο νερό"), ("winter", "Χειμερινό κλείσιμο"),
                   ("cover", "Κάλυμμα & ασφάλεια")]),
-    ("Γαλάζια Αυλή", [("projects", "Έργα"), ("faq", "Συχνές ερωτήσεις"), ("contact", "Επικοινωνία")]),
+    ("Pisina Prokat - Spartakos", [("projects", "Έργα"), ("faq", "Συχνές ερωτήσεις"), ("contact", "Επικοινωνία")]),
 ]
 
 FORM = dict(eb="Δωρεάν προσφορά", h="Πείτε μας για τον χώρο σας. Η προσφορά δεν σας δεσμεύει.",
@@ -62,7 +62,7 @@ def _home(p, B):
  <div class="bh"><div><p class="eyebrow">Γιατί προκάτ</p><h2>Ίδια πισίνα, χωρίς τους μήνες της οικοδομής</h2></div><a href="{vs}">Προκάτ ή μπετόν; Η σύγκριση →</a></div>
  <div class="pgain">
   <div><h3>Χωρίς σκελετό από εργοστάσιο</h3><ul><li>Καλούπια, σίδερα, μπετόν και αναμονή να «τραβήξει».</li><li>Μάστορες που αλλάζουν σε κάθε φάση.</li><li>Χρονοδιάγραμμα που ξεφεύγει με κάθε βροχή.</li><li>Ρωγμή στο μπετόν σημαίνει σπάσιμο.</li></ul></div>
-  <div><h3>Με σκελετό Γαλάζια Αυλή</h3><ul><li>Panels χάλυβα με ακρίβεια χιλιοστού, έτοιμα από το εργοστάσιο.</li><li>Μία ομάδα από την πρώτη μέτρηση ως το πρώτο μπάνιο.</li><li>Ξέρετε από την αρχή πότε θα κολυμπήσετε.</li><li>Σε 15 ή 20 χρόνια αλλάζει μόνο το liner, όχι η πισίνα.</li></ul></div>
+  <div><h3>Με σκελετό Pisina Prokat - Spartakos</h3><ul><li>Panels χάλυβα με ακρίβεια χιλιοστού, έτοιμα από το εργοστάσιο.</li><li>Μία ομάδα από την πρώτη μέτρηση ως το πρώτο μπάνιο.</li><li>Ξέρετε από την αρχή πότε θα κολυμπήσετε.</li><li>Σε 15 ή 20 χρόνια αλλάζει μόνο το liner, όχι η πισίνα.</li></ul></div>
  </div>
 </div></section>
 <section class="band"><div class="w">
@@ -98,7 +98,7 @@ def _home(p, B):
            hero=B.pic("pisina-prokat-thea-thalassa", "el", "(min-width: 1000px) 40vw, 100vw", eager=True),
            hero_cap=B.PHOTOS["pisina-prokat-thea-thalassa"][0],
            ba1=pc("skeletos-pisinas-prokat-panels", "(min-width: 1000px) 30vw, 33vw"),
-           ba2=pc("pisina-prokat-etoimi-gia-nero", "(min-width: 1000px) 30vw, 33vw"),
+           ba2=pc("gkri-liner-pisinas-topothetisi", "(min-width: 1000px) 30vw, 33vw"),
            ba3=pc("tirkouaz-nero-pisinas-leuko-liner", "(min-width: 1000px) 30vw, 33vw"),
            liner_fig=B.fig("liner-psifida-gemisma-pisinas", "el"),
            gal=B.gallery(["pisina-petrino-spiti-limnos", "anthraki-liner-pisina-skalia", "yperypsomeni-pisina-fotismeni",
@@ -107,7 +107,7 @@ def _home(p, B):
            permit=L("permit"), price=L("price"), visit=L("visit"), salt=L("salt"), heat=L("heat"), weekly=L("weekly"))
 
 
-HOME = dict(path="/", title="Πισίνες προκάτ με δωρεάν προσφορά | Γαλάζια Αυλή",
+HOME = dict(path="/", title="Πισίνες προκάτ με δωρεάν προσφορά | Pisina Prokat - Spartakos",
             desc="Πισίνες προκάτ με χαλύβδινο σκελετό και liner Haogenplast, εγγύηση liner 10 ετών. Skimmer, υπερχείλιση, spa, μικρές πισίνες. Ζητήστε δωρεάν προσφορά.",
             h1="Πισίνες προκάτ", short="Αρχική", hero="pisina-prokat-thea-thalassa", body=_home, cls="home", form_id="forma-2", form_title="Έτοιμοι; Η προσφορά είναι δωρεάν.",
             faq=[("Πόσο γρήγορα θα κολυμπήσω;", "Η κατασκευή στο οικόπεδο μετριέται σε εβδομάδες, γιατί ο σκελετός έρχεται έτοιμος και δεν περιμένουμε μπετόν να στεγνώσει. Το ακριβές πρόγραμμα, μαζί με τον χρόνο της έγκρισης, το γράφουμε στην προσφορά."),
@@ -142,7 +142,7 @@ def _projects(p, B):
 PAGES = {"home": HOME}
 
 PAGES["projects"] = dict(
-    slug="erga", short="Έργα", title="Έργα: φωτογραφίες από πισίνες προκάτ | Γαλάζια Αυλή",
+    slug="erga", short="Έργα", title="Έργα: φωτογραφίες από πισίνες προκάτ | Pisina Prokat - Spartakos",
     desc="Φωτογραφίες από πισίνες προκάτ που έχουμε κατασκευάσει: Λήμνος, κήποι, βεράντες, υπερχείλιση, φωτισμός το βράδυ και στάδια κατασκευής.",
     h1="Έργα", hero="pisina-petrino-spiti-limnos", body=_projects,
     rel=["overflow", "spa", "raised", "island"])
@@ -154,7 +154,7 @@ def _faq(p, B):
 
 
 PAGES["faq"] = dict(
-    slug="erotiseis", short="Ερωτήσεις", title="Συχνές ερωτήσεις για πισίνα προκάτ | Γαλάζια Αυλή",
+    slug="erotiseis", short="Ερωτήσεις", title="Συχνές ερωτήσεις για πισίνα προκάτ | Pisina Prokat - Spartakos",
     desc="Απαντήσεις για πισίνες προκάτ: διάρκεια ζωής, άδεια, χρόνος κατασκευής, liner, ρεύμα, νερό, χειμώνας, εγγύηση και πώς βγαίνει η τιμή.",
     h1="Συχνές ερωτήσεις", hero="tirkouaz-nero-pisinas-leuko-liner", body=_faq, faq_title="Οι απαντήσεις",
     faq=[("Τι ακριβώς είναι μια πισίνα προκάτ;", 'Μόνιμη πισίνα με τοιχώματα από γαλβανισμένα χαλύβδινα panels, που φτιάχνονται στο εργοστάσιο και βιδώνονται στο έργο, και στεγάνωση από liner PVC. Δείτε <a href="/skeletos-pisinas-prokat/">τον σκελετό</a> και <a href="/liner-haogenplast/">το liner</a>.'),
@@ -173,7 +173,7 @@ PAGES["faq"] = dict(
 
 
 def _contact(p, B):
-    return """<section class="phero"><div class="w">{crumbs}<p class="eyebrow">Επικοινωνία</p><h1>Επικοινωνία με τη Γαλάζια Αυλή</h1>
+    return """<section class="phero"><div class="w">{crumbs}<p class="eyebrow">Επικοινωνία</p><h1>Επικοινωνία με τη Pisina Prokat - Spartakos</h1>
 <p class="lead">Ο πιο γρήγορος δρόμος: μια φωτογραφία του χώρου στο WhatsApp ή στο Viber, με την περιοχή και περίπου τις διαστάσεις. Ο τεχνικός απαντά συνήθως την ίδια μέρα.</p>
 <div class="cta"><a class="btn" href="tel:{tel}">Κλήση {phone}</a><a class="btn btn-wa" href="https://wa.me/{wa}">{wai}WhatsApp {mobile}</a></div></div></section>
 <section class="band"><div class="w contact-g">
@@ -187,25 +187,25 @@ def _contact(p, B):
 
 
 PAGES["contact"] = dict(
-    slug="epikoinonia", short="Επικοινωνία", title="Επικοινωνία για πισίνα προκάτ | Γαλάζια Αυλή",
+    slug="epikoinonia", short="Επικοινωνία", title="Επικοινωνία για πισίνα προκάτ | Pisina Prokat - Spartakos",
     desc="Τηλέφωνο, WhatsApp, Viber και email για πισίνα προκάτ. Στείλτε φωτογραφία του χώρου και πάρτε γραπτή προσφορά χωρίς χρέωση.",
     h1="Επικοινωνία", hero="pisina-me-xaplostres-kai-deck", body=_contact)
 
 
 PAGES["privacy"] = dict(
-    slug="aporrito", short="Απόρρητο", title="Απόρρητο και χρήση φωτογραφιών | Γαλάζια Αυλή",
+    slug="aporrito", short="Απόρρητο", title="Απόρρητο και χρήση φωτογραφιών | Pisina Prokat - Spartakos",
     desc="Πώς χρησιμοποιούμε τα στοιχεία της φόρμας προσφοράς και ποιοι είναι οι όροι χρήσης των φωτογραφιών του ιστότοπου.",
     h1="Απόρρητο", hero="xylini-stefani-pisinas-leptomereia", no_form=True,
     body="""<section class="phero"><div class="w w-n"><h1>Απόρρητο και φωτογραφίες</h1></div></section>
 <section class="band"><div class="w w-n prose">
-<h2>Ποιος είναι υπεύθυνος</h2><p>Ο ιστότοπος «Γαλάζια Αυλή» ανήκει στην επιχείρηση Πισίνες Σπάρτακος, Ξενοφώντος 112, 176 74 Καλλιθέα, email pisina.gr@gmail.com.</p>
+<h2>Ποιος είναι υπεύθυνος</h2><p>Ο ιστότοπος «Pisina Prokat - Spartakos» ανήκει στην επιχείρηση Πισίνες Σπάρτακος, Ξενοφώντος 112, 176 74 Καλλιθέα, email pisina.gr@gmail.com.</p>
 <h2>Τι στοιχεία συλλέγουμε</h2><p>Μόνο όσα γράφετε στη φόρμα: όνομα, τηλέφωνο, περιοχή, διαστάσεις και σχόλια. Τα στέλνουμε με email στον τεχνικό μας για να σας απαντήσει για την πισίνα σας. Δεν τα πουλάμε, δεν τα δίνουμε σε τρίτους για διαφήμιση και δεν στέλνουμε newsletter.</p>
 <p>Ο ιστότοπος δεν χρησιμοποιεί cookies παρακολούθησης. Οι γραμματοσειρές φορτώνονται από το Google Fonts και ο χάρτης από το Google Maps, που έχουν τους δικούς τους όρους.</p>
 <p>Μπορείτε να ζητήσετε διαγραφή των στοιχείων σας με ένα email στο pisina.gr@gmail.com.</p>
 <h2 id="photos">Φωτογραφίες</h2><p>Οι φωτογραφίες έργων είναι της επιχείρησης Πισίνες Σπάρτακος. Μπορείτε να τις μοιραστείτε με σύνδεσμο προς αυτή τη σελίδα. Για άλλη χρήση, ζητήστε άδεια από τη σελίδα <a href="/epikoinonia/">επικοινωνίας</a>. Οι φωτογραφίες liner με την ένδειξη «φωτογραφία κατασκευαστή» ανήκουν στην Haogenplast.</p>
 </div></section>""")
 
-NOT_FOUND = dict(title="Η σελίδα δεν βρέθηκε | Γαλάζια Αυλή", desc="Η διεύθυνση δεν υπάρχει. Δείτε τις πισίνες προκάτ ή ζητήστε προσφορά.",
+NOT_FOUND = dict(title="Η σελίδα δεν βρέθηκε | Pisina Prokat - Spartakos", desc="Η διεύθυνση δεν υπάρχει. Δείτε τις πισίνες προκάτ ή ζητήστε προσφορά.",
                  h1="Η σελίδα δεν βρέθηκε", hero="tirkouaz-nero-pisinas-leuko-liner",
                  body="""<section class="phero"><div class="w w-n"><h1>Η σελίδα δεν βρέθηκε</h1><p class="lead">Ίσως η διεύθυνση άλλαξε. Ξεκινήστε από την {{k:home|αρχική}}, τα {{k:projects|έργα}} ή γράψτε μας για προσφορά παρακάτω.</p></div></section>""")
 

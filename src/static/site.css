@@ -1,4 +1,4 @@
-/* Γαλάζια Αυλή: whitewash, terracotta and cobalt. Light theme only (owner rule). */
+/* Pisina Prokat - Spartakos: whitewash, terracotta and cobalt. Light theme only (owner rule). */
 :root{
   --bg:#fbf6ee;--paper:#fffdf9;--sand:#f3e8d7;--sand2:#ead9c0;--line:#e2d3bd;
   --ink:#1e2a36;--muted:#5a6570;--terra:#c0532e;--terra-d:#9b3f1f;--cobalt:#2350a6;--cobalt-l:#e6edf9;
@@ -327,3 +327,4 @@ p{margin:0 0 1em}
   .wa-float{bottom:72px;right:14px;width:52px;height:52px}
   .trust b{font-size:28px}
 }
+@media (max-width:440px){.hphone{display:none}}

@@ -1,4 +1,4 @@
-"""Photo captions for Γαλάζια Αυλή. File name + alt + caption are what Google Images reads,
+"""Photo captions for Pisina Prokat - Spartakos. File name + alt + caption are what Google Images reads,
 so every photo has its own descriptive Greek-latin file name and a Greek and English description.
 Haogenplast photos are the manufacturer's pictures and are captioned as such (not our projects)."""
 

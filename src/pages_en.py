@@ -19,7 +19,7 @@ MENU = [
                           ("warranty", "Warranty")]),
     ("Care", [("weekly", "Weekly care"), ("cloudy", "Cloudy or green water"), ("winter", "Winter closing"),
               ("cover", "Cover & safety")]),
-    ("Galazia Avli", [("projects", "Projects"), ("faq", "FAQ"), ("contact", "Contact")]),
+    ("Pisina Prokat - Spartakos", [("projects", "Projects"), ("faq", "FAQ"), ("contact", "Contact")]),
 ]
 
 FORM = dict(eb="Free quote", h="Tell us about your space. The quote is free and commits you to nothing.",
@@ -62,7 +62,7 @@ def _home(p, B):
  <div class="bh"><div><p class="eyebrow">Why prefab</p><h2>The same pool, without months of building work</h2></div><a href="{vs}">Prefab or concrete? The comparison →</a></div>
  <div class="pgain">
   <div><h3>Without a factory-made frame</h3><ul><li>Formwork, rebar, concrete and waiting for it to cure.</li><li>Different trades for every stage.</li><li>A schedule that slips with every rainy day.</li><li>A crack in the concrete means breaking it open.</li></ul></div>
-  <div><h3>With a Galazia Avli frame</h3><ul><li>Steel panels made to the millimetre in the factory.</li><li>One crew from the first measurement to the first swim.</li><li>You know from day one when you will be swimming.</li><li>In 15 or 20 years only the liner changes, not the pool.</li></ul></div>
+  <div><h3>With a Pisina Prokat - Spartakos frame</h3><ul><li>Steel panels made to the millimetre in the factory.</li><li>One crew from the first measurement to the first swim.</li><li>You know from day one when you will be swimming.</li><li>In 15 or 20 years only the liner changes, not the pool.</li></ul></div>
  </div>
 </div></section>
 <section class="band"><div class="w">
@@ -98,7 +98,7 @@ def _home(p, B):
            hero=B.pic("pisina-prokat-thea-thalassa", "en", "(min-width: 1000px) 40vw, 100vw", eager=True),
            hero_cap=B.PHOTOS["pisina-prokat-thea-thalassa"][1],
            ba1=pc("skeletos-pisinas-prokat-panels", "(min-width: 1000px) 30vw, 33vw"),
-           ba2=pc("pisina-prokat-etoimi-gia-nero", "(min-width: 1000px) 30vw, 33vw"),
+           ba2=pc("gkri-liner-pisinas-topothetisi", "(min-width: 1000px) 30vw, 33vw"),
            ba3=pc("tirkouaz-nero-pisinas-leuko-liner", "(min-width: 1000px) 30vw, 33vw"),
            liner_fig=B.fig("liner-psifida-gemisma-pisinas", "en"),
            gal=B.gallery(["pisina-petrino-spiti-limnos", "anthraki-liner-pisina-skalia", "yperypsomeni-pisina-fotismeni",
@@ -107,7 +107,7 @@ def _home(p, B):
            permit=L("permit"), price=L("price"), visit=L("visit"), salt=L("salt"), heat=L("heat"), weekly=L("weekly"))
 
 
-HOME = dict(path="/en/", title="Prefab pools in Greece with a free quote | Galazia Avli",
+HOME = dict(path="/en/", title="Prefab pools in Greece with a free quote | Pisina Prokat - Spartakos",
             desc="Prefab pools with a galvanised steel frame and Haogenplast liner, 10-year liner warranty. Skimmer, overflow, spa and small pools across Greece. Free quote.",
             h1="Prefab pools", short="Home", hero="pisina-prokat-thea-thalassa", body=_home, cls="home", form_id="forma-2",
             form_title="Ready? The quote is free.",
@@ -143,7 +143,7 @@ def _projects(p, B):
 PAGES = {"home": HOME}
 
 PAGES["projects"] = dict(
-    slug="erga", short="Projects", title="Projects: photos of our prefab pools | Galazia Avli",
+    slug="erga", short="Projects", title="Projects: photos of our prefab pools | Pisina Prokat - Spartakos",
     desc="Photos of prefab pools we have built: Limnos, gardens, terraces, overflow pools, lighting at night and construction stages.",
     h1="Projects", hero="pisina-petrino-spiti-limnos", body=_projects,
     rel=["overflow", "spa", "raised", "island"])
@@ -155,7 +155,7 @@ def _faq(p, B):
 
 
 PAGES["faq"] = dict(
-    slug="erotiseis", short="FAQ", title="Prefab pool FAQ: lifespan, permit, timing | Galazia Avli",
+    slug="erotiseis", short="FAQ", title="Prefab pool FAQ: lifespan, permit, timing | Pisina Prokat - Spartakos",
     desc="Answers about prefab pools: lifespan, permit, build time, liner, electricity, water, winter, warranty and how the price is worked out.",
     h1="FAQ", hero="tirkouaz-nero-pisinas-leuko-liner", body=_faq, faq_title="The answers",
     faq=[("What exactly is a prefab pool?", 'A permanent pool whose walls are galvanised steel panels, made in a factory and bolted together on site, sealed with a PVC liner. See <a href="/en/skeletos-pisinas-prokat/">the frame</a> and <a href="/en/liner-haogenplast/">the liner</a>.'),
@@ -174,7 +174,7 @@ PAGES["faq"] = dict(
 
 
 def _contact(p, B):
-    return """<section class="phero"><div class="w">{crumbs}<p class="eyebrow">Contact</p><h1>Contact Galazia Avli</h1>
+    return """<section class="phero"><div class="w">{crumbs}<p class="eyebrow">Contact</p><h1>Contact Pisina Prokat - Spartakos</h1>
 <p class="lead">The fastest way: a photo of the space on WhatsApp or Viber, with the area and rough dimensions. The technician usually answers the same day. We speak English and Greek.</p>
 <div class="cta"><a class="btn" href="tel:{tel}">Call {phone}</a><a class="btn btn-wa" href="https://wa.me/{wa}">{wai}WhatsApp {mobile}</a></div></div></section>
 <section class="band"><div class="w contact-g">
@@ -188,25 +188,25 @@ def _contact(p, B):
 
 
 PAGES["contact"] = dict(
-    slug="epikoinonia", short="Contact", title="Contact us about a prefab pool | Galazia Avli",
+    slug="epikoinonia", short="Contact", title="Contact us about a prefab pool | Pisina Prokat - Spartakos",
     desc="Phone, WhatsApp, Viber and email for a prefab pool in Greece. Send a photo of your space and get a written quote free of charge.",
     h1="Contact", hero="pisina-me-xaplostres-kai-deck", body=_contact)
 
 
 PAGES["privacy"] = dict(
-    slug="aporrito", short="Privacy", title="Privacy and use of photos | Galazia Avli",
+    slug="aporrito", short="Privacy", title="Privacy and use of photos | Pisina Prokat - Spartakos",
     desc="How we use the details you send through the quote form, and the terms for using the photos on this website.",
     h1="Privacy", hero="xylini-stefani-pisinas-leptomereia", no_form=True,
     body="""<section class="phero"><div class="w w-n"><h1>Privacy and photos</h1></div></section>
 <section class="band"><div class="w w-n prose">
-<h2>Who is responsible</h2><p>The «Γαλάζια Αυλή» (Galazia Avli) website belongs to Πισίνες Σπάρτακος (Spartakos Pools), Xenofontos 112, 176 74 Kallithea, email pisina.gr@gmail.com.</p>
+<h2>Who is responsible</h2><p>The «Pisina Prokat - Spartakos» website belongs to Πισίνες Σπάρτακος (Spartakos Pools), Xenofontos 112, 176 74 Kallithea, email pisina.gr@gmail.com.</p>
 <h2>What we collect</h2><p>Only what you type into the form: name, phone, area, dimensions and comments. We email them to our technician so they can answer you about your pool. We don't sell them, we don't pass them to third parties for advertising and we don't send newsletters.</p>
 <p>The site uses no tracking cookies. Fonts load from Google Fonts and the map from Google Maps, which have their own terms.</p>
 <p>You can ask us to delete your details with an email to pisina.gr@gmail.com.</p>
 <h2 id="photos">Photos</h2><p>Project photos belong to Πισίνες Σπάρτακος. You may share them with a link to this page. For any other use, ask for permission on the <a href="/en/epikoinonia/">contact page</a>. Liner photos marked "manufacturer photo" belong to Haogenplast.</p>
 </div></section>""")
 
-NOT_FOUND = dict(title="Page not found | Galazia Avli", desc="This address does not exist. See our prefab pools or ask for a quote.",
+NOT_FOUND = dict(title="Page not found | Pisina Prokat - Spartakos", desc="This address does not exist. See our prefab pools or ask for a quote.",
                  h1="Page not found", hero="tirkouaz-nero-pisinas-leuko-liner",
                  body="""<section class="phero"><div class="w w-n"><h1>Page not found</h1><p class="lead">The address may have changed. Start from the {{k:home|home page}}, the {{k:projects|projects}} or send us a quote request below.</p></div></section>""")
 

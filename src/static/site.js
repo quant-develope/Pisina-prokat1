@@ -1,4 +1,4 @@
-// Γαλάζια Αυλή: menu, photo viewer and the quote form (same lead flow and inbox as the other pool sites).
+// Pisina Prokat - Spartakos: menu, photo viewer and the quote form (same lead flow and inbox as the other pool sites).
 (function () {
   var en = document.documentElement.lang === "en";
   var WA = "306936505824";

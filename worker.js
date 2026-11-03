@@ -1,4 +1,4 @@
-// Worker "pisina-prokat1" (fourth site, Γαλάζια Αυλή): serves site/ as static assets, 301s other hostnames to SITE_URL when REDIRECT is "on",
+// Worker "pisina-prokat1" (fourth site, Pisina Prokat - Spartakos): serves site/ as static assets, 301s other hostnames to SITE_URL when REDIRECT is "on",
 // and handles POST /api/lead from the quote form.
 // A lead is emailed to the owner through Cloudflare Email Routing (binding LEAD in wrangler.jsonc).
 // The sender address must be on the domain, and the destination must be verified in Email Routing.
@@ -32,11 +32,11 @@ export default {
     if (form.get("_honey")) return json({ success: true });
     if (!get("Όνομα") || !get("Τηλέφωνο")) return json({ success: false, message: "name and phone required" }, 400);
 
-    const subject = "Νέα αίτηση (Γαλάζια Αυλή): " + get("Όνομα") + (get("Γλώσσα") === "English" ? " (English)" : "");
+    const subject = "Νέα αίτηση (Pisina Prokat - Spartakos): " + get("Όνομα") + (get("Γλώσσα") === "English" ? " (English)" : "");
     const text = fields.map(([k, v]) => k + ": " + v).join("\n") + "\n";
     const replyTo = /^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]+$/.test(get("Email")) ? get("Email") : "";
     const headers = [
-      "From: =?UTF-8?B?" + b64("Γαλάζια Αυλή (site)") + "?= <" + FROM + ">",
+      "From: =?UTF-8?B?" + b64("Pisina Prokat - Spartakos (site)") + "?= <" + FROM + ">",
       "To: <" + TO + ">",
       replyTo && "Reply-To: <" + replyTo + ">",
       "Subject: =?UTF-8?B?" + b64(subject) + "?=",

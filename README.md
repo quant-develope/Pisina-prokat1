@@ -1,4 +1,4 @@
-# Γαλάζια Αυλή · Πισίνες Προκάτ (fourth pools site)
+# Pisina Prokat - Spartakos (fourth pools site)
 
 Sales-first static site, Greek + English (35 + 35 pages), served by the Cloudflare worker `pisina-prokat1` (Workers Builds: push to `main` = deploy).
 

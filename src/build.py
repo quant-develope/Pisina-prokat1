@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Static site generator for the fourth pools site, «Γαλάζια Αυλή» (Greek + English), a sales-first site.
+"""Static site generator for the fourth pools site, «Pisina Prokat - Spartakos» (Greek + English), a sales-first site.
 
 Run: python3 src/build.py   (rewrites ../site, which the Cloudflare worker serves as-is)
 Content: pages_el*.py / pages_en*.py (one dict per page, same keys in both languages).
@@ -47,7 +47,7 @@ EMAIL = "pisina.gr@gmail.com"
 MAPS = "https://maps.google.com/?cid=370785818317058797"
 FB = "https://www.facebook.com/pisina.com.gr"
 IG = "https://www.instagram.com/pisines.spartakos"
-NAME = {"el": "Γαλάζια Αυλή", "en": "Galazia Avli"}
+NAME = {"el": "Pisina Prokat - Spartakos", "en": "Pisina Prokat - Spartakos"}
 CONTENT = {"el": pages_el, "en": pages_en}
 ADDR = {"el": "Ξενοφώντος 112, 176 74 Καλλιθέα, Αττική", "en": "Xenofontos 112, 176 74 Kallithea, Attica, Greece"}
 
@@ -59,7 +59,7 @@ UI = {
                short_a="Σύντομα", cta_h="Θέλετε να δείτε τι χωράει στον δικό σας χώρο;",
                cta_p="Στείλτε μια φωτογραφία της αυλής στο WhatsApp. Ο τεχνικός απαντά συνήθως την ίδια μέρα.",
                wa="Γράψτε στο WhatsApp", revs="Τι λένε οι πελάτες", revs_all="Όλες οι κριτικές στο Google Maps",
-               rights="Γαλάζια Αυλή · πισίνες προκάτ με χαλύβδινο σκελετό και liner.", copy="© Πισίνες Σπάρτακος",
+               rights="Pisina Prokat - Spartakos · πισίνες προκάτ με χαλύβδινο σκελετό και liner.", copy="© Πισίνες Σπάρτακος",
                trust=[("28", "χρόνια στις πισίνες"), ("10 έτη", "γραπτή εγγύηση liner"), ("1 ομάδα", "από την εκσκαφή ως το νερό"), ("0 €", "κόστος για την προσφορά")]),
     "en": dict(skip="Skip to content", menu="Menu", quote="Free quote", home="Home", call="Call",
                toc="On this page", faq="Questions", rel="See also", gal="From our projects", hours="Mon–Sat 8:00–20:00",
@@ -68,7 +68,7 @@ UI = {
                short_a="In short", cta_h="Want to see what fits in your own space?",
                cta_p="Send a photo of your garden on WhatsApp. The technician usually answers the same day.",
                wa="Message on WhatsApp", revs="What clients say", revs_all="All reviews on Google Maps",
-               rights="Galazia Avli · prefab pools with steel frame and liner.", copy="© Spartakos Pools",
+               rights="Pisina Prokat - Spartakos · prefab pools with steel frame and liner.", copy="© Spartakos Pools",
                trust=[("28", "years building pools"), ("10 yrs", "written liner warranty"), ("1 crew", "from dig to water"), ("€0", "for the quote")]),
 }
 
@@ -175,7 +175,7 @@ WA_ICON = ('<svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><
 
 
 def brand(lang):
-    return '<a class="brand" href="%s">%s<span class="bw"><b>Γαλάζια Αυλή</b><small>%s</small></span></a>' % (path_of(lang, "home"), LOGO, UI[lang]["tag"])
+    return '<a class="brand" href="%s">%s<span class="bw"><b>Pisina Prokat</b><small>Spartakos · %s</small></span></a>' % (path_of(lang, "home"), LOGO, UI[lang]["tag"])
 
 
 def header(p):
@@ -286,7 +286,7 @@ def footer(p):
 def business_ld(lang):
     return {
         "@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "@id": DOMAIN + "/#business",
-        "name": NAME[lang], "alternateName": ["Γαλάζια Αυλή Πισίνες Προκάτ", "Πισίνες Σπάρτακος", "Spartakos Pools"],
+        "name": NAME[lang], "alternateName": ["Pisina Prokat Spartakos", "Πισίνα Προκάτ Σπάρτακος", "Πισίνες Σπάρτακος", "Spartakos Pools"],
         "url": DOMAIN + path_of(lang, "home"), "logo": DOMAIN + "/icon-512.png",
         "image": DOMAIN + "/img/pisina-prokat-thea-thalassa.jpg", "telephone": PHONE_TEL, "email": EMAIL,
         "address": {"@type": "PostalAddress", "streetAddress": "Ξενοφώντος 112" if lang == "el" else "Xenofontos 112",
@@ -311,7 +311,7 @@ def image_ld(names, p):
         out.append({"@context": "https://schema.org", "@type": "ImageObject", "contentUrl": "%s/img/%s.jpg" % (DOMAIN, n),
                     "url": "%s/img/%s.jpg" % (DOMAIN, n), "name": d, "caption": d, "description": d,
                     "width": w, "height": h, "encodingFormat": "image/jpeg", "inLanguage": lang,
-                    "creditText": "Haogenplast" if hg else "Πισίνες Σπάρτακος / Γαλάζια Αυλή",
+                    "creditText": "Haogenplast" if hg else "Πισίνες Σπάρτακος / Pisina Prokat - Spartakos",
                     "copyrightNotice": "© Haogenplast" if hg else UI[lang]["copy"],
                     "creator": {"@type": "Organization", "name": "Haogenplast" if hg else "Πισίνες Σπάρτακος"},
                     "license": DOMAIN + path_of(lang, "privacy") + "#photos",
@@ -557,7 +557,7 @@ def main():
     write("/robots.txt", "User-agent: *\nAllow: /\n\nSitemap: %s/sitemap.xml\n" % DOMAIN)
     write("/_headers", "/img/*\n  Cache-Control: public, max-age=2592000\n/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n"
           "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n")
-    write("/site.webmanifest", json.dumps({"name": "Γαλάζια Αυλή · Πισίνες Προκάτ", "short_name": "Γαλάζια Αυλή", "start_url": "/", "display": "browser",
+    write("/site.webmanifest", json.dumps({"name": "Pisina Prokat - Spartakos", "short_name": "Pisina Prokat", "start_url": "/", "display": "browser",
                                            "background_color": "#fbf6ee", "theme_color": "#c0532e",
                                            "icons": [{"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"},
                                                      {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png"}]}, ensure_ascii=False))
