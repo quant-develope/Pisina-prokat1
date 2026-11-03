@@ -95,13 +95,13 @@ def _home(p, B):
 </div></section>
 """.format(area="Αττική & νησιά", wa=B.WA, wai=B.WA_ICON, form1=B.form("el", "Μάθετε τι πισίνα χωράει στον χώρο σας", "forma"),
            trust=B.trust("el"), reviews=B.reviews("el"), places=places, cards=cards,
-           hero=B.pic("pisina-prokat-thea-thalassa", "el", "(min-width: 1000px) 40vw, 100vw", eager=True),
-           hero_cap=B.PHOTOS["pisina-prokat-thea-thalassa"][0],
+           hero=B.pic("pisina-petrino-spiti-limnos", "el", "(min-width: 1000px) 40vw, 100vw", eager=True),
+           hero_cap=B.PHOTOS["pisina-petrino-spiti-limnos"][0],
            ba1=pc("skeletos-pisinas-prokat-panels", "(min-width: 1000px) 30vw, 33vw"),
            ba2=pc("gkri-liner-pisinas-topothetisi", "(min-width: 1000px) 30vw, 33vw"),
            ba3=pc("tirkouaz-nero-pisinas-leuko-liner", "(min-width: 1000px) 30vw, 33vw"),
            liner_fig=B.fig("liner-psifida-gemisma-pisinas", "el"),
-           gal=B.gallery(["pisina-petrino-spiti-limnos", "anthraki-liner-pisina-skalia", "yperypsomeni-pisina-fotismeni",
+           gal=B.gallery(["pisina-prokat-thea-thalassa", "anthraki-liner-pisina-skalia", "yperypsomeni-pisina-fotismeni",
                           "pisina-me-xaplostres-kai-deck"], "el", "gal gal-4"),
            lap=L("lap"), vs=L("vs"), frame=L("frame"), timeline=L("timeline"), colours=L("colours"), liner=L("liner"), erga=L("projects"),
            permit=L("permit"), price=L("price"), visit=L("visit"), salt=L("salt"), heat=L("heat"), weekly=L("weekly"))
@@ -109,7 +109,7 @@ def _home(p, B):
 
 HOME = dict(path="/", title="Πισίνες προκάτ με δωρεάν προσφορά | Pisina Prokat - Spartakos",
             desc="Πισίνες προκάτ με χαλύβδινο σκελετό και liner Haogenplast, εγγύηση liner 10 ετών. Skimmer, υπερχείλιση, spa, μικρές πισίνες. Ζητήστε δωρεάν προσφορά.",
-            h1="Πισίνες προκάτ", short="Αρχική", hero="pisina-prokat-thea-thalassa", body=_home, cls="home", form_id="forma-2", form_title="Έτοιμοι; Η προσφορά είναι δωρεάν.",
+            h1="Πισίνες προκάτ", short="Αρχική", hero="pisina-petrino-spiti-limnos", body=_home, cls="home", form_id="forma-2", form_title="Έτοιμοι; Η προσφορά είναι δωρεάν.",
             faq=[("Πόσο γρήγορα θα κολυμπήσω;", "Η κατασκευή στο οικόπεδο μετριέται σε εβδομάδες, γιατί ο σκελετός έρχεται έτοιμος και δεν περιμένουμε μπετόν να στεγνώσει. Το ακριβές πρόγραμμα, μαζί με τον χρόνο της έγκρισης, το γράφουμε στην προσφορά."),
                  ("Πόσο κοστίζει;", "Δεν δίνουμε τιμές «από», γιατί δύο πισίνες ίδιου μεγέθους μπορεί να διαφέρουν πολύ σε εκσκαφή, εξοπλισμό και πρόσβαση. Μετά την αυτοψία παίρνετε γραπτή προσφορά με κάθε εργασία χωριστά, χωρίς χρέωση."),
                  ("Δουλεύετε εκτός Αττικής;", "Ναι, σε όλη την Ελλάδα. Έχουμε παραδώσει πισίνες σε Λήμνο, Μύκονο, Ρόδο, Κέρκυρα, Σαλαμίνα, Ωρωπό και Τρίκαλα."),

@@ -288,7 +288,7 @@ def business_ld(lang):
         "@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "@id": DOMAIN + "/#business",
         "name": NAME[lang], "alternateName": ["Pisina Prokat Spartakos", "Πισίνα Προκάτ Σπάρτακος", "Πισίνες Σπάρτακος", "Spartakos Pools"],
         "url": DOMAIN + path_of(lang, "home"), "logo": DOMAIN + "/icon-512.png",
-        "image": DOMAIN + "/img/pisina-prokat-thea-thalassa.jpg", "telephone": PHONE_TEL, "email": EMAIL,
+        "image": DOMAIN + "/img/pisina-petrino-spiti-limnos.jpg", "telephone": PHONE_TEL, "email": EMAIL,
         "address": {"@type": "PostalAddress", "streetAddress": "Ξενοφώντος 112" if lang == "el" else "Xenofontos 112",
                     "addressLocality": "Καλλιθέα" if lang == "el" else "Kallithea", "postalCode": "176 74",
                     "addressRegion": "Αττική" if lang == "el" else "Attica", "addressCountry": "GR"},

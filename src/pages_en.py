@@ -95,13 +95,13 @@ def _home(p, B):
 </div></section>
 """.format(wa=B.WA, wai=B.WA_ICON, form1=B.form("en", "Find out what pool fits your space", "forma"),
            trust=B.trust("en"), reviews=B.reviews("en"), places=places, cards=cards,
-           hero=B.pic("pisina-prokat-thea-thalassa", "en", "(min-width: 1000px) 40vw, 100vw", eager=True),
-           hero_cap=B.PHOTOS["pisina-prokat-thea-thalassa"][1],
+           hero=B.pic("pisina-petrino-spiti-limnos", "en", "(min-width: 1000px) 40vw, 100vw", eager=True),
+           hero_cap=B.PHOTOS["pisina-petrino-spiti-limnos"][1],
            ba1=pc("skeletos-pisinas-prokat-panels", "(min-width: 1000px) 30vw, 33vw"),
            ba2=pc("gkri-liner-pisinas-topothetisi", "(min-width: 1000px) 30vw, 33vw"),
            ba3=pc("tirkouaz-nero-pisinas-leuko-liner", "(min-width: 1000px) 30vw, 33vw"),
            liner_fig=B.fig("liner-psifida-gemisma-pisinas", "en"),
-           gal=B.gallery(["pisina-petrino-spiti-limnos", "anthraki-liner-pisina-skalia", "yperypsomeni-pisina-fotismeni",
+           gal=B.gallery(["pisina-prokat-thea-thalassa", "anthraki-liner-pisina-skalia", "yperypsomeni-pisina-fotismeni",
                           "pisina-me-xaplostres-kai-deck"], "en", "gal gal-4"),
            lap=L("lap"), vs=L("vs"), frame=L("frame"), timeline=L("timeline"), colours=L("colours"), liner=L("liner"), erga=L("projects"),
            permit=L("permit"), price=L("price"), visit=L("visit"), salt=L("salt"), heat=L("heat"), weekly=L("weekly"))
@@ -109,7 +109,7 @@ def _home(p, B):
 
 HOME = dict(path="/en/", title="Prefab pools in Greece with a free quote | Pisina Prokat - Spartakos",
             desc="Prefab pools with a galvanised steel frame and Haogenplast liner, 10-year liner warranty. Skimmer, overflow, spa and small pools across Greece. Free quote.",
-            h1="Prefab pools", short="Home", hero="pisina-prokat-thea-thalassa", body=_home, cls="home", form_id="forma-2",
+            h1="Prefab pools", short="Home", hero="pisina-petrino-spiti-limnos", body=_home, cls="home", form_id="forma-2",
             form_title="Ready? The quote is free.",
             faq=[("How soon can I swim?", "Building on site takes weeks, because the frame arrives ready-made and there is no concrete to cure. The exact schedule, together with the time for the approval, is written in the quote."),
                  ("How much does it cost?", "We don't give 'from' prices, because two pools of the same size can differ a lot in digging, equipment and access. After the site visit you get a written quote with every job listed, free of charge."),
