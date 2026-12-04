@@ -8,6 +8,17 @@ const FROM = "form@spartakos-pisina.com";
 const TO = "pisina.gr@gmail.com";
 const MAX_FIELD = 2000;
 
+// The owner reads leads in Greek: answers chosen on the English pages (and the language itself)
+// are turned into the Greek wording of the same option before the email is written.
+const TR = {
+  "English": "Αγγλικά",
+  "Pool for a villa / Airbnb": "Πισίνα για βίλα / Airbnb",
+  "Hotel pool": "Πισίνα ξενοδοχείου",
+  "Overflow": "Υπερχείλιση",
+  "Pool for my home": "Πισίνα για το σπίτι μου",
+  "Not sure yet": "Δεν ξέρω ακόμα",
+};
+
 // Pages removed on 2026-11-03 when this site was narrowed to pools for villas, holiday lets and hotels
 // (other Spartakos sites own small pools and spas, islands and liner replacement).
 const MOVED = {
@@ -38,17 +49,28 @@ export default {
     const fields = [];
     for (const [k, v] of form) {
       const value = String(v).trim().slice(0, MAX_FIELD);
-      if (!k.startsWith("_") && value) fields.push([k.slice(0, 50), value]);
+      if (!k.startsWith("_") && value) fields.push([k.slice(0, 50), TR[value] || value]);
     }
     const get = (k) => (fields.find((f) => f[0] === k) || [])[1] || "";
     if (form.get("_honey")) return json({ success: true });
     if (!get("Όνομα") || !get("Τηλέφωνο")) return json({ success: false, message: "name and phone required" }, 400);
 
-    const subject = "Νέα αίτηση (Pisina Prokat - Spartakos): " + get("Όνομα") + (get("Γλώσσα") === "English" ? " (English)" : "");
-    const text = fields.map(([k, v]) => k + ": " + v).join("\n") + "\n";
+    const english = get("Γλώσσα") === "Αγγλικά";
+    const subject = "Νέα αίτηση (Pisina Prokat - Spartakos): " + get("Όνομα") + (english ? " (από την αγγλική σελίδα)" : "");
+    let when = "";
+    try { when = new Date().toLocaleString("el-GR", { timeZone: "Europe/Athens", dateStyle: "full", timeStyle: "short" }); } catch { when = new Date().toISOString(); }
+    const text = [
+      "Νέα αίτηση προσφοράς από την ιστοσελίδα " + url.hostname,
+      "Ημερομηνία: " + when,
+      "",
+      ...fields.map(([k, v]) => k + ": " + v),
+      "",
+      english ? "Ο πελάτης συμπλήρωσε τη φόρμα στην αγγλική έκδοση της ιστοσελίδας: όσα έγραψε ο ίδιος (π.χ. το μήνυμα) μπορεί να είναι στα αγγλικά.\n" : "",
+      "Για απάντηση καλέστε τον πελάτη στο τηλέφωνο που έδωσε" + (get("Email") ? " ή απαντήστε σε αυτό το email." : "."),
+    ].filter((l, i, a) => l !== "" || a[i - 1] !== "").join("\n") + "\n";
     const replyTo = /^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]+$/.test(get("Email")) ? get("Email") : "";
     const headers = [
-      "From: =?UTF-8?B?" + b64("Pisina Prokat - Spartakos (site)") + "?= <" + FROM + ">",
+      "From: =?UTF-8?B?" + b64("Pisina Prokat - Spartakos (ιστοσελίδα)") + "?= <" + FROM + ">",
       "To: <" + TO + ">",
       replyTo && "Reply-To: <" + replyTo + ">",
       "Subject: =?UTF-8?B?" + b64(subject) + "?=",
