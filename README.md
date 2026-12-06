@@ -22,3 +22,5 @@ Sales-first static site, Greek + English (35 + 35 pages), served by the Cloudfla
 
 This site owns **pools for villas, holiday lets / Airbnb, studios and small hotels**. Do not add small/courtyard pool,
 spa, island or liner-replacement pages: other Spartakos sites own those topics. Removed pages 301 in `worker.js` (MOVED).
+
+Builds: push to `main` starts Cloudflare Workers Builds through the Cloudflare GitHub app. If a push gets no "Workers Builds" check on GitHub, the app link is broken (happened 2026-12-04, reconnected 2026-12-06): GitHub → Settings → Applications → Cloudflare Workers and Pages.
